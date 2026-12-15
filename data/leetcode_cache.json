@@ -1,6 +1,6 @@
 {
   "username": "uzair_khan_work",
-  "ranking": 1398620,
+  "ranking": 1399317,
   "solved": {
     "Easy": 111,
     "Medium": 18,
@@ -10,10 +10,10 @@
   "totals": {
     "Easy": 980,
     "Medium": 2162,
-    "Hard": 1000,
-    "All": 4142
+    "Hard": 1001,
+    "All": 4143
   },
-  "total_questions": 4142,
+  "total_questions": 4143,
   "by_date": {
     "2026-06-17": 6,
     "2026-06-18": 5,
@@ -97,5 +97,5 @@
     "2026-11-15": 1
   },
   "latest": "2026-11-15",
-  "fetched_at": "2026-12-14T18:12:53+00:00"
+  "fetched_at": "2026-12-15T22:24:34+00:00"
 }
