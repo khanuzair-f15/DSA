@@ -7,7 +7,7 @@ there is all leetcode DSA question in this repp
 
 ## LeetCode Journey
 
-**115 solutions tracked in this repository** — difficulty, languages and complexity, tracked automatically.
+**116 solutions tracked in this repository** — difficulty, languages and complexity, tracked automatically.
 
 </div>
 
@@ -26,8 +26,8 @@ _GitHub repository data — independent of the live profile above. A solution mi
 
 <table>
 <tr>
-<td align="center">🧠<br/><b>115</b><br/>Solved</td>
-<td align="center">🟢<br/><b>100</b><br/>Easy</td>
+<td align="center">🧠<br/><b>116</b><br/>Solved</td>
+<td align="center">🟢<br/><b>101</b><br/>Easy</td>
 <td align="center">🟠<br/><b>15</b><br/>Medium</td>
 <td align="center">🔴<br/><b>0</b><br/>Hard</td>
 </tr>
@@ -43,9 +43,9 @@ _GitHub repository data — independent of the live profile above. A solution mi
 
 ## 🎯 Progress
 
-**115** solutions in this repository
+**116** solutions in this repository
 
-🟢 Easy — **100**<br>
+🟢 Easy — **101**<br>
 🟠 Medium — **15**<br>
 🔴 Hard — **0**
 
@@ -64,7 +64,7 @@ Difficulty mix at a glance — the radar scales with the numbers above, so it st
 
 ## 💻 Language Profile
 
-C++ — **104**<br>
+C++ — **105**<br>
 Python — **8**<br>
 Unknown — **3**<br>
 
@@ -94,7 +94,7 @@ _Fewer than three languages today renders as compact bars; the radar takes over 
 
 Most common time: **O(n)** · Most common space: **O(1)**
 
-Time complexity analyzed: **93/115** · Space complexity analyzed: **109/115**
+Time complexity analyzed: **94/116** · Space complexity analyzed: **110/116**
 
 _Complexity values are automatically inferred from the submitted source code using static analysis. They represent estimated worst-case complexity and may be marked `Unknown` when the analyzer cannot determine them confidently._
 
@@ -184,6 +184,7 @@ _Unknown means the analyzer was not confident enough — intentional, and prefer
 | 2269 | [Count Elements With Strictly Smaller and Greater Elements](https://leetcode.com/problems/count-elements-with-strictly-smaller-and-greater-elements) | 🟢 Easy | C++ | O(n) | O(1) |
 | 2324 | [Find Triangular Sum of an Array](https://leetcode.com/problems/find-triangular-sum-of-an-array) | 🟠 Medium | C++ | Unknown | O(n) |
 | 2383 | [Add Two Integers](https://leetcode.com/problems/add-two-integers) | 🟢 Easy | C++ | O(1) | O(1) |
+| 2384 | [Root Equals Sum of Children](https://leetcode.com/problems/root-equals-sum-of-children) | 🟢 Easy | C++ | O(1) | O(1) |
 | 2486 | [Most Frequent Even Element](https://leetcode.com/problems/most-frequent-even-element) | 🟢 Easy | C++ | O(n log n) | O(n) |
 | 2491 | [Smallest Even Multiple](https://leetcode.com/problems/smallest-even-multiple) | 🟢 Easy | C++ | O(1) | O(1) |
 | 2502 | [Sort the People](https://leetcode.com/problems/sort-the-people) | 🟢 Easy | C++ | O(n log n) | O(n) |
@@ -226,7 +227,7 @@ _Unknown means the analyzer was not confident enough — intentional, and prefer
 
 ## 💓 Repository Pulse
 
-Problems solved: **115** · Languages: **3** · Complexity analyzed: **80%** · Last updated: **2027-01-01**
+Problems solved: **116** · Languages: **3** · Complexity analyzed: **80%** · Last updated: **2027-01-01**
 
 ---
 
