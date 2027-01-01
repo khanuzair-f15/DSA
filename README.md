@@ -7,7 +7,7 @@ there is all leetcode DSA question in this repp
 
 ## LeetCode Journey
 
-**116 solutions tracked in this repository** — difficulty, languages and complexity, tracked automatically.
+**117 solutions tracked in this repository** — difficulty, languages and complexity, tracked automatically.
 
 </div>
 
@@ -26,8 +26,8 @@ _GitHub repository data — independent of the live profile above. A solution mi
 
 <table>
 <tr>
-<td align="center">🧠<br/><b>116</b><br/>Solved</td>
-<td align="center">🟢<br/><b>101</b><br/>Easy</td>
+<td align="center">🧠<br/><b>117</b><br/>Solved</td>
+<td align="center">🟢<br/><b>102</b><br/>Easy</td>
 <td align="center">🟠<br/><b>15</b><br/>Medium</td>
 <td align="center">🔴<br/><b>0</b><br/>Hard</td>
 </tr>
@@ -43,9 +43,9 @@ _GitHub repository data — independent of the live profile above. A solution mi
 
 ## 🎯 Progress
 
-**116** solutions in this repository
+**117** solutions in this repository
 
-🟢 Easy — **101**<br>
+🟢 Easy — **102**<br>
 🟠 Medium — **15**<br>
 🔴 Hard — **0**
 
@@ -64,7 +64,7 @@ Difficulty mix at a glance — the radar scales with the numbers above, so it st
 
 ## 💻 Language Profile
 
-C++ — **105**<br>
+C++ — **106**<br>
 Python — **8**<br>
 Unknown — **3**<br>
 
@@ -94,7 +94,7 @@ _Fewer than three languages today renders as compact bars; the radar takes over 
 
 Most common time: **O(n)** · Most common space: **O(1)**
 
-Time complexity analyzed: **94/116** · Space complexity analyzed: **110/116**
+Time complexity analyzed: **95/117** · Space complexity analyzed: **111/117**
 
 _Complexity values are automatically inferred from the submitted source code using static analysis. They represent estimated worst-case complexity and may be marked `Unknown` when the analyzer cannot determine them confidently._
 
@@ -156,6 +156,7 @@ _Unknown means the analyzer was not confident enough — intentional, and prefer
 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index) | 🟢 Easy | C++ | O(n) | O(n) |
 | 742 | [To Lower Case](https://leetcode.com/problems/to-lower-case) | 🟢 Easy | Python | O(n) | O(n) |
 | 782 | [Jewels and Stones](https://leetcode.com/problems/jewels-and-stones) | 🟢 Easy | C++ | O(m + n) | O(1) |
+| 783 | [Search in a Binary Search Tree](https://leetcode.com/problems/search-in-a-binary-search-tree) | 🟢 Easy | C++ | O(2^n) | O(2^n) |
 | 792 | [Binary Search](https://leetcode.com/problems/binary-search) | 🟢 Easy | C++ | O(log n) | O(1) |
 | 953 | [Reverse Only Letters](https://leetcode.com/problems/reverse-only-letters) | 🟢 Easy | C++ | Unknown | O(1) |
 | 958 | [Sort Array By Parity II](https://leetcode.com/problems/sort-array-by-parity-ii) | 🟢 Easy | C++ | O(n) | O(1) |
@@ -227,7 +228,7 @@ _Unknown means the analyzer was not confident enough — intentional, and prefer
 
 ## 💓 Repository Pulse
 
-Problems solved: **116** · Languages: **3** · Complexity analyzed: **80%** · Last updated: **2027-01-01**
+Problems solved: **117** · Languages: **3** · Complexity analyzed: **80%** · Last updated: **2027-01-01**
 
 ---
 
